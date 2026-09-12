@@ -52,6 +52,7 @@ h1 { font-size: clamp(3.3rem, 7.2vw, 6.6rem); line-height: .96; letter-spacing: 
 .section { padding: 130px 0; }
 .service-section { padding-bottom: 70px; }
 .experience-section { padding-top: 70px; }
+.experience-section { padding-bottom: 70px; }
 .line { border-top: 1px solid var(--line); }
 .marker { display: flex; gap: 22px; color: var(--muted); margin-bottom: 52px; }
 .marker b { color: var(--burgundy); font-weight: 400; }
@@ -74,7 +75,7 @@ summary b { font-family: var(--mono); font-size: .7rem; text-transform: uppercas
 summary i { color: var(--teal); font-style: normal; font-size: 1.4rem; }
 details[open] summary i { transform: rotate(45deg); }
 details p { padding-left: 100px; color: var(--muted); margin: 0 0 15px; font-size: .92rem; }
-.work { background: var(--panel); padding: 130px 0; }
+.work { background: var(--panel); padding: 70px 0 130px; }
 .work-intro { display: flex; justify-content: space-between; align-items: end; margin-bottom: 55px; }
 .work-intro p { max-width: 240px; color: var(--muted); }
 .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
@@ -85,7 +86,7 @@ details p { padding-left: 100px; color: var(--muted); margin: 0 0 15px; font-siz
 .cards hr { border: 0; border-top: 1px solid var(--line); margin: 34px 0 18px; }
 .skills-head { margin-bottom: 40px; }
 .tags { font-family: var(--mono); color: var(--teal); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 18px 0; line-height: 2.3; }
-.contact { padding: 140px 0 100px; }
+.contact { padding: 70px 0 100px; }
 .contact h2 { font-size: clamp(3.4rem, 7vw, 7.6rem); margin: 32px 0 60px; }
 .contact-row { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); padding-top: 24px; }
 .contact-row p { color: var(--muted); }
