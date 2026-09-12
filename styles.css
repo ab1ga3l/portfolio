@@ -50,6 +50,8 @@ h1 { font-size: clamp(3.3rem, 7.2vw, 6.6rem); line-height: .96; letter-spacing: 
 .ticker div { padding: 14px 0; animation: marquee 22s linear infinite; }
 .ticker span { color: var(--burgundy); padding: 0 28px; }
 .section { padding: 130px 0; }
+.service-section { padding-bottom: 70px; }
+.experience-section { padding-top: 70px; }
 .line { border-top: 1px solid var(--line); }
 .marker { display: flex; gap: 22px; color: var(--muted); margin-bottom: 52px; }
 .marker b { color: var(--burgundy); font-weight: 400; }
